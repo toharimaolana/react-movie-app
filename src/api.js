@@ -1,7 +1,8 @@
 import axios from "axios";
 
-const apiKey = process.env.REACT_APP_APIKEY;  
-const baseUrl = process.env.REACT_APP_BASEURL; 
+const apiKey = process.env.REACT_APP_APIKEY || "a3143fa33a27bd69470414c4041d1966";  
+const baseUrl = process.env.REACT_APP_BASEURL || "https://api.themoviedb.org/3"; 
+
 
 // Base image paths
 export const IMAGE_BASE_URL = "https://image.tmdb.org/t/p/";
