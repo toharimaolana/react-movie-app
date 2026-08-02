@@ -1,103 +1,62 @@
-<<<<<<< HEAD
-# 🎬 React Movie Explorer
+# 🎬 Movieku — Cinema Portal & Explorer
 
-A modern movie explorer built with **React**, **Axios**, and **Tailwind CSS**.  
-This app consumes the **[The Movie Database (TMDb)](https://www.themoviedb.org/)** public API to display popular movies and allows you to search for your favorites.  
+A cinema-grade movie portal inspired by **Netflix**, **Apple TV+**, **A24**, and **Letterboxd**, built with **React**, **Axios**, and **Tailwind CSS**.  
+Consumes the **[The Movie Database (TMDb)](https://www.themoviedb.org/)** public API to deliver a rich, interactive movie discovery experience.
 
-✨ Features:
-- Dark modern UI with Tailwind CSS
-- Responsive grid layout for movie cards
-- Live search with debounced API calls
-- Movie posters, release dates, and ratings from TMDb
+---
 
+## ✨ Features
+
+- 🍿 **Immersive Hero Spotlight**: Featured movie banner with backdrop crossfade, synopsis, TMDb score, and instant trailer playback.
+- 🎨 **Cinema-Grade Aesthetic**: Pitch Black dark mode (`#09090B`), custom vector SVG icons, and A24-style editorial typography (**Outfit** & **Plus Jakarta Sans**).
+- ⭐ **Letterboxd-Style Ratings**: Custom score badges with Rotten Tomatoes / Letterboxd color thresholds.
+- 🏷️ **Tactile Category & Genre Pills**: Filter popular, trending, top-rated movies, and 15+ TMDb movie genres.
+- 📽️ **Movie Details & Trailer Modal**: Embedded YouTube player, tagline, top cast chips, runtime, and release info.
+- ❤️ **Persistent Watchlist**: Bookmark favorite movies stored in `localStorage` with live toast notifications.
+- 🔎 **Debounced Live Search**: Instant title search with keyboard shortcut support.
 
 ---
 
 ## 🛠️ Tech Stack
-- **React** (Create React App)
-- **Axios** (for API calls)
-- **Tailwind CSS** (for styling)
-- **TMDb API** (for movie data)
+
+- **React 18** (Create React App)
+- **Axios** (API requests)
+- **Tailwind CSS v4** (Styling & glassmorphism)
+- **Google Fonts** (Outfit & Plus Jakarta Sans)
+- **TMDb API** (Movie data, genres, cast, trailers)
 
 ---
 
-## ⚙️ Setup & Installation
+## ⚙️ Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+REACT_APP_APIKEY=YOUR_TMDB_API_KEY
+REACT_APP_BASEURL=https://api.themoviedb.org/3
+```
+
+---
+
+## 🚀 Setup & Running Locally
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/toharimaolana/react-movie-app
+   git clone https://github.com/toharimaolana/react-movie-explorer.git
    cd react-movie-explorer
-   
-========
+   ```
 
-# Getting Started with Create React App
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+3. Start development server:
+   ```bash
+   npm start
+   ```
 
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
->>>>>>> 1329600 (Initialize project using Create React App)
+4. Build for production:
+   ```bash
+   npm run build
+   ```
